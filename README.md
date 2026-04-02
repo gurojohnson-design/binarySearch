@@ -6,6 +6,10 @@ Don't forget to install webpack and other things from package.json!
 
 Good Luck!
 
+webpack
+
+    npm install --save-dev webpack webpack-cli
+    
 gh-pages install
 
     npm install gh-pages --save-dev
